@@ -1,0 +1,14 @@
+body ache
+chills
+cough
+fatigue
+fever
+headache
+nausea
+runny nose
+sneezing
+sore throat
+vomiting
+duration_days
+severity_moderate
+age_group_child
